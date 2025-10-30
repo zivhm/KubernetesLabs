@@ -43,8 +43,6 @@
 
 ### 01. Create Namespace
 
-### 01.01. Create Namespace
-
 ```sh
 # In this sample `codewizard` is the desired name space
 $ kubectl create namespace codewizard

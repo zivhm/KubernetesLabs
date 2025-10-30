@@ -18,7 +18,7 @@
 ## Creating deployments using `kubectl create`
 
 - We start with creating the following deployment
-  [praqma/network-multitool](https://github.com/Praqma/Network-MultiTool)
+  [wbitt/network-multitool](https://github.com/wbitt/Network-MultiTool)
 - This is a multitool for container/network testing and troubleshooting.
 
 <!-- inPage TOC start -->
