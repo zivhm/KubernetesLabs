@@ -18,7 +18,7 @@
 ## Creating deployments using `kubectl create`
 
 - We start with creating the following deployment
-  [wbitt/network-multitool](https://github.com/wbitt/Network-MultiTool)
+  [praqma/network-multitool](https://github.com/praqma/Network-MultiTool)
 - This is a multitool for container/network testing and troubleshooting.
 
 <!-- inPage TOC start -->
@@ -55,7 +55,7 @@ namespace/codewizard created
 
 ```sh
 # Deploy the first container
-$ kubectl create deployment multitool -n codewizard --image=praqma/network-multitool
+$ kubectl create deployment multitool -n codewizard --image=Praqma/network-multitool
 deployment.apps/multitool created
 ```
 
@@ -102,7 +102,7 @@ service/multitool   NodePort   10.102.73.248   <none>        80:31418/TCP   3s
 
 - Grab the port from the previous output.
   - Port: In the above sample its `31418` [`80:31418/TCP`]
-  - IP: we will need to gtrab the cluster ip using `kubectl cluster-info`
+  - IP: we will need to grab the cluster ip using `kubectl cluster-info`
 
 ```sh
 
