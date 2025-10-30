@@ -96,7 +96,7 @@ multitool-7885b5f94f-9s7xh   1/1     Running   0
 nginx-647fb5956d-v8d2w       1/1     Running   0
 ```
 
-### 0Playing with K8S replicas
+### Playing with K8S replicas
 
 - Lets play with the replica and see K8S in action
 - Open a second terminal and execute:
